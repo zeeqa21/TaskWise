@@ -38,3 +38,9 @@ TaskWise is a mobile academic planner and study assistant designed to help unive
 ## Copyright
 
 © 2026 TaskWise. All Rights Reserved.
+
+## Application Screenshots
+
+### Home Dashboard
+
+![TaskWise Home Dashboard](screenshots/home_dashboard.png)
