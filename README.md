@@ -50,8 +50,6 @@ TaskWise uses SharedPreferences with JSON to store task information and applicat
 
 ## Screenshots
 
-## Screenshots
-
 ### Dashboard
 ![TaskWise Dashboard](screenshots/dashboard.png)
 
