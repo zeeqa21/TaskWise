@@ -1,46 +1,77 @@
+
 # TaskWise
 ### Plan Smart. Study Better. Stay Ahead.
 
-TaskWise is a mobile academic planner and study assistant designed to help university students organise their academic responsibilities, manage tasks and plan their study time more effectively.
+TaskWise is a native Android application developed to help university students manage their academic tasks, organise study schedules, and keep track of upcoming deadlines.
 
 ## Features
 
-- **Academic Planner:** Add and manage academic tasks.
-- **My Tasks:** View saved academic tasks.
-- **Smart Study Planner:** Generate a study plan based on available study hours and task difficulty.
-- **History:** View previously saved task records.
-- **About:** View application and developer information.
+- **Academic Planner:** Create academic tasks with subject, category, difficulty, estimated study hours and deadlines.
+- **Smart Task Prioritizer:** Identify task urgency based on remaining days before the deadline.
+- **Smart Study Planner:** Distribute available study hours according to task difficulty.
+- **Task Management:** View pending tasks, mark tasks as completed and delete tasks.
+- **Reminder Notifications:** Set reminders 7 days, 3 days, 1 day or on the task deadline.
+- **Task History:** View completed academic tasks.
+- **Semester Week System:** Choose automatic or manual semester week settings.
+- **About:** View application and student information.
 
 ## Technologies Used
 
 - Kotlin
-- XML
 - Android Studio
+- XML
 - SharedPreferences
-- Android SDK
+- JSON
+- Android AlarmManager
+- Android Notifications
 
-## Installation and Setup
+## Requirements
 
-1. Download or clone this repository.
-2. Open Android Studio.
-3. Select Open and choose the TaskWise project folder.
-4. Allow Gradle to sync.
-5. Connect an Android device or start an emulator.
-6. Click Run to launch the application.
+- Android Studio
+- Android device or emulator
+- Minimum Android SDK: API 24
 
-## Developer Information
+## Installation
 
-- **Name:** Nurin Haziqah Binti Halmi
-- **Student ID:** 2025477636
-- **Class:** 3B2
-- **Programme Code:** CS270
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/zeeqa21/TaskWise.git
+   ```
+
+2. Open the project in Android Studio.
+3. Allow Gradle to sync.
+4. Connect an Android device or start an emulator.
+5. Click **Run** to launch the application.
+
+## Data Storage
+
+TaskWise uses SharedPreferences with JSON to store task information and application settings locally on the device.
+
+## Screenshots
+
+Add your application screenshots below.
+
+### Dashboard
+![TaskWise Dashboard](home_dashboard.png)
+
+## Limitations
+
+- Task information is stored locally on the device.
+- The application does not currently support cloud synchronisation.
+- Notifications depend on Android notification permissions and device settings.
+
+## Developer
+
+**Name:** Nurin Haziqah Binti Halmi  
+**Student ID:** 2025477636  
+**Class:** 3B2  
+**Programme Code:** CS270
+
+## Repository
+
+[TaskWise on GitHub](https://github.com/zeeqa21/TaskWise)
 
 ## Copyright
 
-© 2026 TaskWise. All Rights Reserved.
-
-## Application Screenshots
-
-### Home Dashboard
-
-![TaskWise Home Dashboard](screenshots/home_dashboard.png)
+© 2026 Nurin Haziqah Binti Halmi. All rights reserved.
