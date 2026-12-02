@@ -50,10 +50,31 @@ TaskWise uses SharedPreferences with JSON to store task information and applicat
 
 ## Screenshots
 
-Add your application screenshots below.
+## Screenshots
 
 ### Dashboard
-![TaskWise Dashboard](home_dashboard.png)
+![TaskWise Dashboard](screenshots/dashboard.png)
+
+### Semester Settings
+![Semester Settings](screenshots/semester_settings.png)
+
+### Academic Planner
+![Academic Planner](screenshots/academic_planner.png)
+
+### My Task 
+![My Task](screenshots/my_tasks.png)
+
+### Smart Study Planner
+![Smart Study Planner](screenshots/smart_study_planner.png)
+
+### Reminders
+![Reminders](screenshots/reminders.png)
+
+### Saved History
+![Saved History](screenshots/saved_history.png)
+
+### About TaskWise
+![About TaskWise](screenshots/about_taskwise.png)
 
 ## Limitations
 
